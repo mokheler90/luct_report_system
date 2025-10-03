@@ -1,0 +1,53 @@
+/* Footer Styles */
+.footer {
+  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%) !important;
+  border-top: 1px solid #4a5f7a;
+  margin-top: auto;
+}
+
+.footer-content h6 {
+  color: #ecf0f1;
+  font-weight: 600;
+}
+
+.footer-links a {
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #3498db !important;
+}
+
+/* Ensure footer stays at bottom */
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Responsive footer */
+@media (max-width: 768px) {
+  .footer {
+    text-align: center;
+  }
+  
+  .footer .row > div {
+    margin-bottom: 1rem;
+  }
+  
+  .footer-links {
+    flex-wrap: wrap;
+    gap: 1rem !important;
+  }
+}
+
+/* Print styles for footer */
+@media print {
+  .footer {
+    display: none !important;
+  }
+}
